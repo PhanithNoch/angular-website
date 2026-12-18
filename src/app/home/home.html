@@ -1,0 +1,33 @@
+ 
+
+  <div id="carouselStacked" class="carousel slide">
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+    
+    </div>
+  </div>
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="https://static.vecteezy.com/system/resources/previews/002/006/774/non_2x/paper-art-shopping-online-on-smartphone-and-new-buy-sale-promotion-backgroud-for-banner-market-ecommerce-free-vector.jpg" class="d-block w-100" alt="...">
+    </div>
+
+   
+  </div>
+</div>
+  <div class="row mt-4">
+
+  
+@for (product of products(); track $index) {
+   <div class="col-3">
+  <section class="card mb-4" (click)="navigateToProductDetails(product.id)">
+  <img [src]="product.image" class="card-img-top" alt="{{product.name}}">
+  <div class="card-body">
+    <h4 class="card-title">{{product.name}}</h4>
+    <p class="card-text">{{product.price | currency}}</p>
+    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+  </div>
+</section>
+</div>
+
+}
+</div>

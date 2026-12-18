@@ -1,0 +1,40 @@
+ .ecommerce-footer {
+      background-color: #111827;
+      color: #d1d5db;
+    }
+    .ecommerce-footer h6 {
+      color: #ffffff;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .ecommerce-footer a {
+      color: #9ca3af;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .ecommerce-footer a:hover {
+      color: #ffffff;
+    }
+    .social-btn {
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background-color: #1f2937;
+      color: #ffffff !important;
+      transition: background-color 0.2s ease;
+    }
+    .social-btn:hover {
+      background-color: #3b82f6;
+    }
+    .payment-badge {
+      background-color: #1f2937;
+      border: 1px solid #374151;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #e5e7eb;
+    }
