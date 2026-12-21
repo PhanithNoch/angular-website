@@ -1,11 +1,10 @@
 import { Component, inject, signal } from '@angular/core';
-import { Menu } from '../models/menu.model';
 import { CurrencyPipe, NgClass } from '@angular/common';
 import {Router} from '@angular/router';
-import { ProductService } from '../product-service';
+import { ProductService } from '../../../../product-service';
 
 @Component({
-  imports: [CurrencyPipe, NgClass],
+  imports: [CurrencyPipe],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',

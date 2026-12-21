@@ -1,0 +1,16 @@
+<div class="row g-0 min-vh-100">
+  <aside id="adminNav" class="lg:drawer lg:col-2 bg-dark text-white p-3">
+    <nav class="nav flex-column gap-2">
+      <a class="nav-link text-white active" routerLink="/admin/">Products</a>
+      <a class="nav-link text-white" routerLink="/admin/category" >Category</a>
+      <a class="nav-link text-white" >Users</a>
+    </nav>
+  </aside>
+  <main class="col p-4">
+    <button class="btn btn-primary lg:d-none mb-3" data-bs-toggle="drawer" data-bs-target="#adminNav">Menu</button>
+
+    <router-outlet/>
+  </main>
+</div>
+
+

@@ -2,9 +2,10 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { CurrencyPipe, NgClass } from '@angular/common';
 import { Menu } from './models/menu.model';
-import { Navbar } from './navbar/navbar';
+import { Navbar } from './layout/navbar/navbar';
+import { Footer } from './layout/footer/footer';
 @Component({
-  imports: [RouterOutlet, CurrencyPipe,Navbar],
+  imports: [RouterOutlet, CurrencyPipe, Navbar, Footer],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
