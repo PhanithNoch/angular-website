@@ -1,0 +1,35 @@
+<div class="row">
+  <div class="col">
+    <!-- <button  class="btn btn-primary">Create</button> -->
+    <a routerLink="/admin/create-product">Create</a>
+  </div>
+</div>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Title</th>
+      <th scope="col">Price</th>
+      <th scope="col">Category</th>
+      <th scope="col">Image</th>
+      <th scope="col">Handle</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (pd of products(); track pd.id ?? $index) {
+      <tr>
+        <th scope="row">{{ pd.id }}</th>
+        <td>{{ pd.title }}</td>
+        <td>{{ pd.price}}</td>
+        <td>{{ pd.category }}</td>
+        <td>
+          <img [src]="pd.image" [alt]="pd.title" width="50" class="img-thumbnail">
+        </td>
+        <td>
+          <button class="btn btn-sm btn-danger" (click)="onDelete(pd.id)">Delete</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

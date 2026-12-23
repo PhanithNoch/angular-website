@@ -1,0 +1,18 @@
+
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <label for="exampleFormControlInput" class="form-label mb-2">Name</label>
+    <input type="text" formControlName="title" class="form-control" id="exampleFormControlInput" placeholder="Product Name">
+
+     <label for="exampleFormControlInput" class="form-label mb-2">price</label>
+    <input type="text" formControlName="price" class="form-control" id="exampleFormControlInput" placeholder="Price">
+
+
+     <label for="exampleFormControlInput" class="form-label mb-2">Category</label>
+    <input type="text" formControlName="category" class="form-control" id="exampleFormControlInput" placeholder="category">
+
+         <label for="exampleFormControlInput" class="form-label mb-2">Image Url </label>
+    <input type="text" formControlName="image_url" class="form-control" id="exampleFormControlInput" placeholder="Image Url">
+
+    <button type="submit">Submit</button>
+</form>

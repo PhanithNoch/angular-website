@@ -46,7 +46,11 @@ export const routes: Routes = [
             //   { path: '', redirectTo: 'product', pathMatch: 'full' },
       {
         path: '',
-        loadComponent: () => import('./pages/admin/product/product').then((m) => m.Product),
+        loadComponent: () => import('./pages/admin/products/product/product').then((m) => m.Product),
+      },
+        {
+        path: 'create-product',
+        loadComponent: () => import('./pages/admin/products/create-product/create-product').then((m) => m.CreateProduct),
       },
          {
         path: 'category',
