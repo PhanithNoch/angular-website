@@ -1,0 +1,20 @@
+<div class="container">
+
+   <form [formGroup]="form" (ngSubmit)="onSubmit()" class="p-4 border rounded" data-bs-validate>
+  <input type="email" formControlName="email" class="form-control mb-3" placeholder="Email" required>
+  @if(form.controls.email.invalid && form.controls.email.touched){
+    <p style="color: red;">Email is required</p>
+  }
+  
+
+  <input type="password" formControlName="password" class="form-control mb-3" placeholder="Password" required>
+    @if(form.controls.password.invalid && form.controls.password.touched){
+    <p style="color: red;">Password is required</p>
+  }
+  <div class="form-field mb-3"><input type="checkbox" class="check" id="keepSignedIn"><label for="keepSignedIn">Keep me signed in</label></div>
+  
+  <button type="submit" [disabled]="form.invalid" class="btn-solid theme-primary w-100">Sign In</button>
+</form>
+
+
+</div>
